@@ -1,10 +1,11 @@
-import SearchBox from "./assets/SearchBox"
+import WeatherApp from "./assets/WeatherApp";
 const App = () => {
   return (
     <>
-   <SearchBox />
+      <WeatherApp/>
     </>
   );
 }
 
 export default App
+
